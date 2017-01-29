@@ -13,7 +13,7 @@ Deltageren fikk ingen problemer med å logge seg inn i systemet. Hovedsiden oppl
 
 * __finne vaktene sine__
 
-Deltageren ble forvirret om hvilke vakter som var hennes og ønsket at det stod annerledes tekst på hennes vakter og de ledige vaktene
+Deltageren ble forvirret om hvilke vakter som var hennes og ønsket at det stod annerledes tekst på hennes vakter og de ledige vaktene. Hun noterte deretter at hun også ønsket å se vakter som hun allerede hadde gjennomført.
 
 * __Forklare hva hun forventet skulle skje om hun trykket på forskjellige knapper i hovedsiden og menyen__
 
@@ -21,15 +21,33 @@ Deltageren forstod hvordan det meste funket, men "overtid og fravær" knappen te
 
 * __søke om fravær__
 
-Deltageren prøvde først å trykke på en av vaktene sine. Deretter brukte hun "søknader" tabben i menyen heller enn "overtid og fravær" knappen i forsiden. Hun forstod først ikke at hun allerede var på riktig tab og forstod ikke hva skjemaet hun så passet til. Hun ønsket å kunne se hvilket skjema hun var på.
+Deltageren prøvde først å trykke på en av vaktene sine. Deretter brukte hun "søknader" tabben i menyen heller enn "overtid og fravær" knappen i forsiden. Hun forstod først ikke at hun allerede var på riktig tab og forstod ikke hva skjemaet hun så passet til. Hun ønsket å kunne se hvilket skjema hun var på.  
+Hun prøvde deretter å komme seg tilbake til hovedsiden ved å trykke på logoen, og ble skuffet over at ingenting skjedde.
 
-* finne kontaktinformasjonen til en ansatt basert på stilling  
-* finne kontaktinformasjonen til en ansatt basert på navn  
-* finne fram til kontorets hovedside  
-* legge til en ny vakt
-* Godkjenne et vaktbytte  
-* redigere adressen sin  
-* endre på tilgjengeligheten sin  
+* __finne kontaktinformasjonen til en ansatt basert på stilling eller navn__
 
+Deltageren fant lett fram til riktig fane i menyen og klarte å søke etter en person med stillingen deres. Når hun skulle søke med navn derimot innså hun ikke at det måtte gjøres i et annet felt, og prøvde å søke i stilling feltet. Hun ble også overasket over hvilken informasjon som fantes i tabellen og forstod ikke hva alt var.
+
+* __finne fram til kontorets hovedside__
+
+Her fikk hun ingen problemer med å finne fram. Derimot ble hun forvirret om hvilken hovedside hun var på når hun først var der. Hun syntes det hadde vært greit med en tittel eller noe som ga henne mulighet til å vite på hvilken side hun befant seg.
+  
+* __legge til en ny vakt__
+
+Deltageren trykket på den store "ledige vakter" knappen og kom seg til vaktadministrasjons siden. Her trykket hun på vakten som stod i kalenderen men forstod absolutt ingenting om hva "antall" var. Etter forklaring sa hun at hun egentlig forventet å kunne sette en presis person på slike vakter, og at hun forventet å kunne sette inn antall folk per vakt i en egen sinnstillingside, der hun hadde satt antallet for alle forskjellige vakttyper (hverdag, natt, helg, osv) slik at hun ikke trengte å skrive det inn hver gang hun ville opprette en vakt. For å legge til ekstra vakter forventet hun og ha en ekstra knapp.
+
+* __Godkjenne et vaktbytte__
+
+Deltageren gikk tilbake til forsiden via menyen og trykket på "bytteforespørsel" teksten som hun tenkte var en knapp. Hun ble omdirigert til riktig side men var overrasket når hun fant ut at hun ikke allerede var på "bytte" tabben. Dermed ønsket hun at det enten var klart hvilket tab hun var på, eller at hun ble sendt til riktig sted.
+
+* __redigere adressen sin__
+
+Denne oppgaven fikk hun ingen problemer med.
+
+* __endre på tilgjengeligheten sin__
+
+
+
+* __navigere fritt i mobilversjonen og si det hun syntes__
 
 ##Test 2:
