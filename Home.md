@@ -7,11 +7,11 @@
 
 
 Gruppe 4:  
-Heggebø,  Rebekka Ågesdatter  
-Langdal, Håvard 
-Leknes, Ole Amandus 
-Opseth, Knut Egil 
-Skuggevik, Tor 
-Solheim, Torkil  
-Sundrønning, Marie Louise Prat  
-van Lessen, Tjabe Johannes
+Heggebø,  Rebekka Ågesdatter    
+Langdal, Håvard   
+Leknes, Ole Amandus   
+Opseth, Knut Egil   
+Skuggevik, Tor   
+Solheim, Torkil    
+Sundrønning, Marie Louise Prat    
+van Lessen, Tjabe Johannes  
