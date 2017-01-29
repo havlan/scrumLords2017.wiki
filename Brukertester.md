@@ -42,12 +42,14 @@ Deltageren gikk tilbake til forsiden via menyen og trykket på "bytteforespørse
 
 * __redigere adressen sin__
 
-Denne oppgaven fikk hun ingen problemer med.
+Denne oppgaven fikk hun ingen problemer med. Hun kommenterte derimot at hun ikke var fryktelig interessert i et bilde av seg selv, og at hun ikke så behovet for en historikk dersom det burde være i kalenderen, og at det hadde blitt en alt for lang liste.
 
 * __endre på tilgjengeligheten sin__
 
-
+Deltageren fant riktig side ved å trykke på "tilgjengelighet" knappen. Hun prøvde å trykke på vaktene men fant ut at hun hverken kunne dra over flere vakter, eller velge flere knapper av gangen. Når 
 
 * __navigere fritt i mobilversjonen og si det hun syntes__
+
+Deltageren opplevde den mobile versjonen som mer attraktiv visuelt enn den fulle versjonen.
 
 ##Test 2:
