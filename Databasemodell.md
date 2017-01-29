@@ -1,3 +1,5 @@
 # Databasemodell
 
-[[https://github.com//hlongdayle/scrumLords2017/blob/frontEnd/public/img/Skjermbilde%202017-01-26%20kl.%2017.10.33.png|alt=octocat]]
+Dette er hvordan vi har satt opp databasen.
+
+[[https://raw.githubusercontent.com/hlongdayle/scrumLords2017/frontEnd/public/img/DB-model.png|alt=octocat]]
