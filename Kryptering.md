@@ -1,4 +1,4 @@
-#cryptoHash(Kryptering)
+#Kryptering
   
 
 [cryptoHash.js](https://github.com/hlongdayle/scrumLords2017/blob/master/middlewares/cryptoHash.js)  
