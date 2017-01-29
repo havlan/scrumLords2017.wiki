@@ -1,4 +1,4 @@
-#overviewAdmin (Godkjenning)
+#overviewAdmin (Oversikt over ansatte for administrasjonen)
   
 
 [overviewAdmin.js](https://github.com/hlongdayle/scrumLords2017/blob/master/public/frontendJS/approvalAdmin.js)  
