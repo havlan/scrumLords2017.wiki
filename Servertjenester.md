@@ -1,152 +1,152 @@
-# Servertjenester
-| VERB | URL | Beskrivelse                    |
-|------|-----|--------------------------------|
-| GET  | /   | Returnerer html-side med meny. |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
-|      |     |                                |
+#Servertjenester
+| VERB | URL                               | Beskrivelse                                                                                                                                                                                                                                                              |
+|------|-----------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| GET  | /                                 | Returnerer html-side med meny.                                                                                                                                                                                                                                           |
+| GET  | /login                            | Returnerer login-siden.                                                                                                                                                                                                                                                  |
+| POST | /login                            | Logger brukeren inn i systemet. Hvis brukeren har skrevet inn gyldig informasjon blir brukeren sendt til /calendar hvis det er en vanlig bruker og /frontpageadmin hvis det er en adminbruker. Hvis brukeren oppgir ugyldig informasjon blir han sendt til /login igjen. |
+| GET  | /logout                           | Logger brukeren ut av systemet og sender han til /login.                                                                                                                                                                                                                 |
+| GET  | /getEmployee                      | SQL-spørring, returnerer info om ansatte fra databasen.                                                                                                                                                                                                                  |
+| GET  | /getOneEmployee                   | SQL-spørring, returnerer info om brukeren som er logget inn.                                                                                                                                                                                                             |
+| GET  | /getEmployeeRestricted            | Begrensing av /getEmployee                                                                                                                                                                                                                                               |
+| GET  | /getType                          | SQL-spørring, info om typer ansatte.                                                                                                                                                                                                                                     |
+| GET  | /getShift                         | SQL-spørring, info om alle skift.                                                                                                                                                                                                                                        |
+| GET  | /getShift_has_employee            | SQL-spørring, info om hvem som ha hvilket skift.                                                                                                                                                                                                                         |
+| GET  | /getRequest                       | SQL-spørring, info om alle forespørsler.                                                                                                                                                                                                                                 |
+| GET  | /getAbsence                       | SQL-spørring, info om alle fraværsregistreringer.                                                                                                                                                                                                                        |
+| GET  | /getOvertime                      | SQL-spørring, info om alle overtidsregistreringer.                                                                                                                                                                                                                       |
+| GET  | /getVaktoversiktSite              |                                                                                                                                                                                                                                                                          |
+| GET  | /getEmployee_shifts_toCurrentDate |                                                                                                                                                                                                                                                                          |
+| GET  |                                   |                                                                                                                                                                                                                                                                          |
+| GET  |                                   |                                                                                                                                                                                                                                                                          |
+| GET  |                                   |                                                                                                                                                                                                                                                                          |
+| GET  |                                   |                                                                                                                                                                                                                                                                          |
+| GET  |                                   |                                                                                                                                                                                                                                                                          |
+| GET  |                                   |                                                                                                                                                                                                                                                                          |
+| GET  |                                   |                                                                                                                                                                                                                                                                          |
+| GET  |                                   |                                                                                                                                                                                                                                                                          |
+| GET  |                                   |                                                                                                                                                                                                                                                                          |
+| GET  |                                   |                                                                                                                                                                                                                                                                          |
+| GET  |                                   |                                                                                                                                                                                                                                                                          |
+| GET  |                                   |                                                                                                                                                                                                                                                                          |
+| GET  |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
+|      |                                   |                                                                                                                                                                                                                                                                          |
