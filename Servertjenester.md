@@ -1,3 +1,7 @@
+#Servertjenester
+
+Alle URL'er bortsett fra loginsiden er beskyttet med at man må være logget inn for å komme gjennom. Man blir sendt til loginsiden hvis man prøver å skrive inn en URL uten å være logget inn.
+
 | VERB   | URL                                  | Beskrivelse                                                                                                                                                                                                                                                              |
 |--------|--------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | GET    | /                                    | HTML, meny-side.                                                                                                                                                                                                                                                         |
