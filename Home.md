@@ -1,11 +1,11 @@
 # WIKI HOME
+<img src="https://raw.githubusercontent.com/hlongdayle/scrumLords2017/frontEnd/public/img/MinVakt.png" width="100">
 
 1. [Krav] (Krav) 
 1. [Brukertester / modeller](Brukertester) 
 1. [System] (System)
 
-  
-  
+ 
   
   
 Gruppe 4:  
