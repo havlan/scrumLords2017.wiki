@@ -15,3 +15,4 @@
     * [CI og testing] (CI_Test)
     * [Sikkerhet] (Sikkerhet)
     * [Kildekode] (Kildekode)
+      * [Godkjenning] (Godkjenning (approvalAdmin))
