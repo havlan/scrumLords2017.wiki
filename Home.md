@@ -1,4 +1,4 @@
-# WIKI HOME
+# Min Vakt
 <img src="https://raw.githubusercontent.com/hlongdayle/scrumLords2017/frontEnd/public/img/MinVakt.png" width="100">
 
 1. [Krav] (Krav) 
