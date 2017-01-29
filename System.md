@@ -1,0 +1,10 @@
+# System
+1. [Arkitektur] (link) 
+1. [Prosjektstruktur] (link) 
+1. [Klassediagram] (link) 
+1. [Servertjenester] (link) 
+1. [Databasemodell] (link) 
+1. [Kildekode] (link) 
+1. [Installasjon] (link)
+1. [CI og testing] (link)
+1. [Sikkerhet] (link) 
