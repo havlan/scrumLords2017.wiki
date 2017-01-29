@@ -9,5 +9,6 @@ Deltageren har jobbet som assistent i over 2 år og bruker det nåværende syste
 Deltageren ble spurt om følgende:
 * Logge seg inn i systemet
 * Forklare hva hun forventet skulle skje om hun trykket på forskjellige knapper
+
 ##Test 2:
 Foretatt ar Rebekka, onsdag 25. Januar 2017
