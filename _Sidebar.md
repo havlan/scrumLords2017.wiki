@@ -11,7 +11,7 @@
     * [Klassediagram] (Klassediagram)
     * [Servertjenester] (Servertjenester)
     * [Databasemodell] (Databasemodell)
-    * [Kildekode] (Kildekode)
     * [Installasjon] (Installasjon)
     * [CI og testing] (CI_Test)
     * [Sikkerhet] (Sikkerhet)
+    * [Kildekode] (Kildekode)
