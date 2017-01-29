@@ -2,7 +2,7 @@
 
 Vi har valgt og sette opp databasen på følgende måte:
 
-"Employee" knyttes gjennom "shift_has_employee" til "shift". Dette er hoved sammenhengen mellom en vakt og en ansatt. Ut ifra denne "mange til mange" sammenhengen har vi da endel hjelpetabeller til å lagre nødvendig tilleggsdata som f.eks. "overtime". 
+"Employee" knyttes gjennom "shift_has_employee" til "shift". Dette er hoved sammenhengen mellom en vakt og en ansatt. Ut ifra denne "mange til mange" sammenhengen har vi da en del hjelpetabeller til å lagre nødvendig tilleggsdata som f.eks. "overtime". 
 
 "LoginInfo" tabellen lagrer nødvendig login data. 
 
