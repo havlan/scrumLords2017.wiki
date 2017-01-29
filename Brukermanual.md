@@ -1,4 +1,6 @@
 # Brukermanual
+##Login 
+Velkomstsiden. Her kan man logge inn med brukernavn og passord eller be om nytt passord ved å trykke 'glemt passord' og deretter sende inn epost og brukernavn. Nytt passord blir da sendt på epost. 
 
 ## Min Vakt:
 Tar deg til brukerens egen "hjemskjerm"  
