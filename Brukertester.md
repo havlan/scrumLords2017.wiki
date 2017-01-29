@@ -22,7 +22,7 @@ Deltageren forstod hvordan det meste funket, men "overtid og fravær" knappen te
 
 * __søke om fravær__
 
-Deltageren prøvde først å trykke på en av vaktene sine. Deretter brukte hun "søknader" tabben i menyen heller enn "overtid og fravær" knappen i forsiden. Hun forstod først ikke at hun allerede var på riktig tab og forstod ikke hva skjemaet hun så passet til. Hun ønsket å kunne se hvilket skjema hun var på.  
+Deltageren prøvde først å trykke på en av vaktene sine. Deretter brukte hun "søknader" tabben i menyen heller enn "overtid og fravær" knappen i forsiden. Hun forstod først ikke at hun allerede var på riktig tab og forstod ikke hva skjemaet hun så passet til. Hun ønsket å kunne se hvilket skjema hun var på.
 Hun prøvde deretter å komme seg tilbake til hovedsiden ved å trykke på logoen, og ble skuffet over at ingenting skjedde.
 
 * __finne kontaktinformasjonen til en ansatt basert på stilling eller navn__
@@ -35,7 +35,7 @@ Her fikk hun ingen problemer med å finne fram. Derimot ble hun forvirret om hvi
   
 * __legge til en ny vakt__
 
-Deltageren trykket på den store "ledige vakter" knappen og kom seg til vaktadministrasjons siden. Her trykket hun på vakten som stod i kalenderen men forstod absolutt ingenting om hva "antall" var. Etter forklaring sa hun at hun egentlig forventet å kunne sette en presis person på slike vakter, og at hun forventet å kunne sette inn antall folk per vakt i en egen sinnstillingside, der hun hadde satt antallet for alle forskjellige vakttyper (hverdag, natt, helg, osv) slik at hun ikke trengte å skrive det inn hver gang hun ville opprette en vakt. For å legge til ekstra vakter forventet hun og ha en ekstra knapp.
+Deltageren trykket på den store "ledige vakter" knappen og kom seg til vaktadministrasjons siden. Her trykket hun på vakten som stod i kalenderen men forstod absolutt ingenting om hva "antall" var. Etter forklaring sa hun at hun egentlig forventet å kunne sette en presis person på slike vakter, og at hun forventet å kunne sette inn antall folk per vakt i en egen sinnstillingside, der hun hadde satt antallet for alle forskjellige vakttyper (hverdag, natt, helg, osv) slik at hun ikke trengte å skrive det inn hver gang hun ville opprette en vakt. For å legge til ekstra vakter forventet hun og ha en ekstra knapp. Hun ble også skuffet over at hun ikke fikk vite om noe var registrert.
 
 * __Godkjenne et vaktbytte__
 
