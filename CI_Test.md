@@ -6,7 +6,7 @@ Testingen var et verktøy, men enkle post/put forespørsler til serveren med pos
  
 Kontinuerlig integrasjonsystem brukte vi Travis-CI, et veldig lett og velfungerende system som gjør akkurat det vi trenger, teste deployering og alltid sørge for at systemet gjør akkurat som ment.
 
-**Tester**  
+**TestRapporter**  
 * [Get](testGet)  
 * [Post](testPost) 
 
