@@ -1,4 +1,4 @@
 #Backend
 
 
-[Kryptering](Kryptering(cryptoHash))
+[Kryptering](Kryptering)
