@@ -1,4 +1,6 @@
 # Installasjon
+
+### Viktig angående produksjonsmodus, set NODE_ENV=production for å sette produksjonsmodus (sette miljøvariablen til production)
   
 **Installasjon på Heroku**
 * Hvis prosjektet og koden er basert på Heroku fra starten av er det bare å pushe til heroku master (eksempel)    
