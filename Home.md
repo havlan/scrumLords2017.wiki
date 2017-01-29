@@ -1,3 +1,7 @@
+***
+ 
+<img src="https://raw.githubusercontent.com/hlongdayle/scrumLords2017/frontEnd/public/img/MinVakt.png" width="150"> 
+
 # Innholdsfortegnelse
 * [Hjem] (Home)  
   * [Krav] (Krav)  
@@ -20,10 +24,7 @@
       * [Frontend] (Frontend)
       * [Backend] (Backend)
 
-
-***
  
-<img src="https://raw.githubusercontent.com/hlongdayle/scrumLords2017/frontEnd/public/img/MinVakt.png" width="150">  
     
 
 Av:  
