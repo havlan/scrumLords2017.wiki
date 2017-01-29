@@ -29,3 +29,10 @@ Enkelte funksjoner har blitt begrenset av innføringen av content security polic
 * Brukes for å "trimme" html tagger fra inn-data til databasen, flere lager for å få til dette.
 * Brukes også for å sjekke enkelte datatyper ved hjelp av regulære uttrykk.
 
+###Generate-Password
+* Genererer et tilfeldig passord
+* Støtte for å konfigurere hvordan det skal se ut
+
+###Passport-local
+* Sammenheng med passport og session
+* Local strategy er her MySQL koblingen
