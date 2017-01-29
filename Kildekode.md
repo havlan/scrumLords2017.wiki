@@ -1,4 +1,4 @@
 #Innholdsfortegnelse
 
-* [ApprovalAddmin (Godkjenning)](#approvaladdmin-godkjenning)  
+* [ApprovalAddmin (Godkjenning)](Godkjenning (approvalAdmin))  
 * [overviewAddmin (Oversikt over ansatte for administrasjonen)](#overviewadmin-godkjenning)
