@@ -1,1 +1,1 @@
-# Domenemodell
+<img src="https://raw.githubusercontent.com/hlongdayle/scrumLords2017/master/public/img/domenemodell.png">
