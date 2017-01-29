@@ -12,6 +12,7 @@
     * [Servertjenester] (Servertjenester)
     * [Databasemodell] (Databasemodell)
     * [Installasjon] (Installasjon)
+    * [Brukermanual] (Brukermanual)
     * [CI og testing] (CI_Test)
     * [Sikkerhet] (Sikkerhet)
     * [Dokumentasjon av kildekode] (Dokumentasjon av kildekode)
