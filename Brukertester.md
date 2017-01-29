@@ -8,7 +8,6 @@ Testen ble foretatt i deltagerens eget hjem. Systemet manglet fortsatt noen funk
 Deltageren har jobbet som assistent i over 2 år og bruker det nåværende systemet ukentlig. Generelt bruker hun systemet for å kjekke når hun har vakter, endre tilgjengeligheten sin for de nærmeste dagene og en gang i blant for å bytte noen vakter med andre. 
 
 ###Under testingen
-Deltageren ble spurt om følgende:
 * __Logge seg inn i systemet__
  
 Deltageren fikk ingen problemer med å logge seg inn i systemet. Hovedsiden opplevde hun som litt trang, og ønsket at innholdet skulle være litt mer sentrert. Hun opplevde også dropdown menyene på noen av elementene i menyen som avanserte.
