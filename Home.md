@@ -4,11 +4,10 @@
 1. [Brukertester / modeller](Brukertester) 
 1. [System] (System)
 
- 
- 
- 
-
-
+  
+  
+  
+  
 Gruppe 4:  
 Heggebø,  Rebekka Ågesdatter    
 Langdal, Håvard   
