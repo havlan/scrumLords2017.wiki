@@ -4,10 +4,12 @@
 1. [Brukertester / modeller](Brukertester) 
 1. [System] (System)
 
-   
+***
+ 
 <img src="https://raw.githubusercontent.com/hlongdayle/scrumLords2017/frontEnd/public/img/MinVakt.png" width="150">  
     
-Gruppe 4:  
+
+Av:  
 Heggebø,  Rebekka Ågesdatter    
 Langdal, Håvard   
 Leknes, Ole Amandus   
