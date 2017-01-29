@@ -14,6 +14,6 @@
     * [Installasjon] (Installasjon)
     * [CI og testing] (CI_Test)
     * [Sikkerhet] (Sikkerhet)
-    * [Kildekode] (Kildekode)
+    * [Dokumentasjon av kildekode] (Dokumentasjon av kildekode)
       * [Frontend] (Frontend)
       * [Backend] (Backend)
