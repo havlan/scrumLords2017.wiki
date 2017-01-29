@@ -1,7 +1,7 @@
 # Installasjon
 
 ##Lokal testing  
-Sørg for å ha installert `npm` og `node.js`  
+Sørg for å ha installert `npm` og `node.js` [last ned node.js](https://nodejs.org/en/download/)  
 `git clone https://github.com/hlongdayle/scrumLords2017.git`  
 `cd to/the/right/directory`  
 `npm install`  
