@@ -1,3 +1,3 @@
 #Tabs
 
-*  [Kryptering](Kryptering)
+*  [Kryptering (cryptoHash)](Kryptering)
