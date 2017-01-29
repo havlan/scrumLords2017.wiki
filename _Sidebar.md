@@ -3,6 +3,8 @@
     * [User Stories Oversikt](UserStoriesOversikt)  
     * [Domenemodell] (Domenemodell)  
   * [Brukertester] (Brukertester)  
+    * [Test 1] (Test 1)
+    * [Test 2] (Test 2)
   * [System] (System) 
     * [Arkitektur] (Arkitektur)
     * [Prosjektstruktur] (Prosjektstruktur)
