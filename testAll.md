@@ -59,7 +59,7 @@
 </tr>
 </thead>
 <tbody><tr>
-	<td class="file high" data-value="scrumLords2017"><a href="scrumLords2017\index.html">scrumLords2017</a></td>
+	<td class="file high" data-value="scrumLords2017">scrumLords2017</a></td>
 	<td data-value="97.83" class="pic high"><div class="chart"><div class="cover-fill" style="width: 97%;"></div><div class="cover-empty" style="width:3%;"></div></div></td>
 	<td data-value="97.83" class="pct high">97.83%</td>
 	<td data-value="46" class="abs high">45/46</td>
@@ -72,7 +72,7 @@
 	</tr>
 
 <tr>
-	<td class="file low" data-value="scrumLords2017/controllers"><a href="scrumLords2017\controllers\index.html">scrumLords2017/controllers</a></td>
+	<td class="file low" data-value="scrumLords2017/controllers">scrumLords2017/controllers</a></td>
 	<td data-value="48.13" class="pic low"><div class="chart"><div class="cover-fill" style="width: 48%;"></div><div class="cover-empty" style="width:52%;"></div></div></td>
 	<td data-value="48.13" class="pct low">48.13%</td>
 	<td data-value="241" class="abs low">116/241</td>
@@ -85,7 +85,7 @@
 	</tr>
 
 <tr>
-	<td class="file medium" data-value="scrumLords2017/middlewares"><a href="scrumLords2017\middlewares\index.html">scrumLords2017/middlewares</a></td>
+	<td class="file medium" data-value="scrumLords2017/middlewares">scrumLords2017/middlewares</a></td>
 	<td data-value="64.29" class="pic medium"><div class="chart"><div class="cover-fill" style="width: 64%;"></div><div class="cover-empty" style="width:36%;"></div></div></td>
 	<td data-value="64.29" class="pct medium">64.29%</td>
 	<td data-value="42" class="abs medium">27/42</td>
