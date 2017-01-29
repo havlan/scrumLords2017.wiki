@@ -9,5 +9,5 @@ Kontinuerlig integrasjonsystem brukte vi Travis-CI, et veldig lett og velfungere
 **TestRapporter**  
 * [Get](testGet)  
 * [Post](testPost) 
-
+* [StressTest](stressTest)
  
