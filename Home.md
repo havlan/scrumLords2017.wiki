@@ -1,4 +1,4 @@
-<img src = "https://travis-ci.org/hlongdayle/scrumLords2017.png">
+<img src = "https://travis-ci.org/havlan/scrumLords2017.png">
 
 <img src="https://raw.githubusercontent.com/hlongdayle/scrumLords2017/frontEnd/public/img/MinVakt.png" width="150"> 
 
